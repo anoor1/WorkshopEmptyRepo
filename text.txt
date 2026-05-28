@@ -1,0 +1,2 @@
+this is the example of text file for our repository
+this is first attempt
